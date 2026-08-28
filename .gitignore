@@ -1,5 +1,6 @@
-CLAUDE.md
 .DS-Store
 
 zig-out/
+zig-pkg/
+
 .zig-cache/
