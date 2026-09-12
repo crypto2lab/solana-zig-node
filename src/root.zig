@@ -11,6 +11,7 @@ pub const IpEchoInfoRequest = ip_echo.IpEchoInfoRequest;
 pub const IpEchoInfoResponse = ip_echo.IpEchoInfoResponse;
 
 pub const channel = @import("./channel.zig");
+pub const keystore = @import("./keystore.zig");
 
 pub const gossip = @import("./gossip/gossip.zig");
 
